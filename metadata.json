@@ -1,0 +1,8 @@
+{
+  "name": "Speed Tracker",
+  "description": "A simple and clean speed tracking app using GPS.",
+  "requestFramePermissions": [
+    "geolocation",
+    "screen-wake-lock"
+  ]
+}
